@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Alice",
+    "question": "How much does the new phone cost?",
+    "intent": "pricing",
+    "reply": "Hello Alice, our pricing information is available on the website. We also offer discounts for bulk orders."
+  },
+  {
+    "name": "Bob",
+    "question": "Do you ship to New York?",
+    "intent": "shipping",
+    "reply": "Hi Bob, shipping usually takes 3–5 business days."
+  },
+  {
+    "name": "Charlie",
+    "question": "What is the warranty period for laptops?",
+    "intent": "warranty",
+    "reply": "Dear Charlie, we provide 1-year warranty and accept returns within 30 days."
+  },
+  {
+    "name": "Diana",
+    "question": "Can you tell me more about the product features?",
+    "intent": "product",
+    "reply": "Hello Diana, you can find detailed product information in our catalog."
+  },
+  {
+    "name": "Ethan",
+    "question": "Is there any discount available right now?",
+    "intent": "pricing",
+    "reply": "Hello Ethan, our pricing information is available on the website. We also offer discounts for bulk orders."
+  },
+  {
+    "name": "Fiona",
+    "question": "How many days does delivery take?",
+    "intent": "shipping",
+    "reply": "Hi Fiona, shipping usually takes 3–5 business days."
+  },
+  {
+    "name": "George",
+    "question": "What should I do if the item is defective?",
+    "intent": "warranty",
+    "reply": "Dear George, we provide 1-year warranty and accept returns within 30 days."
+  },
+  {
+    "name": "Hannah",
+    "question": "Is this product suitable for children?",
+    "intent": "product",
+    "reply": "Hello Hannah, you can find detailed product information in our catalog."
+  },
+  {
+    "name": "Ian",
+    "question": "Where can I check shipping status?",
+    "intent": "shipping",
+    "reply": "Hi Ian, shipping usually takes 3–5 business days."
+  },
+  {
+    "name": "Jane",
+    "question": "Do you have installment plans for expensive items?",
+    "intent": "other",
+    "reply": "Hi Jane, thank you for reaching out. We’ll get back to you soon!"
+  }
+]

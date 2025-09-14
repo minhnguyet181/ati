@@ -1,0 +1,11 @@
+name,question,intent,reply
+Alice,How much does the new phone cost?,pricing,"Hello Alice, our pricing information is available on the website. We also offer discounts for bulk orders."
+Bob,Do you ship to New York?,shipping,"Hi Bob, shipping usually takes 3–5 business days."
+Charlie,What is the warranty period for laptops?,warranty,"Dear Charlie, we provide 1-year warranty and accept returns within 30 days."
+Diana,Can you tell me more about the product features?,product,"Hello Diana, you can find detailed product information in our catalog."
+Ethan,Is there any discount available right now?,pricing,"Hello Ethan, our pricing information is available on the website. We also offer discounts for bulk orders."
+Fiona,How many days does delivery take?,shipping,"Hi Fiona, shipping usually takes 3–5 business days."
+George,What should I do if the item is defective?,warranty,"Dear George, we provide 1-year warranty and accept returns within 30 days."
+Hannah,Is this product suitable for children?,product,"Hello Hannah, you can find detailed product information in our catalog."
+Ian,Where can I check shipping status?,shipping,"Hi Ian, shipping usually takes 3–5 business days."
+Jane,Do you have installment plans for expensive items?,other,"Hi Jane, thank you for reaching out. We’ll get back to you soon!"
